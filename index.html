@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexGen | Web Design & Strategic Freelancing</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">Nex<span>Gen</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact.html" class="nav-cta">Start Journey</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div style="max-width: 1100px;">
+            <h1>Architecting the<br><span>Next Generation</span> of Web.</h1>
+            <p>We deliver high-impact digital experiences that blend visionary design with technical precision to scale your business exponentially.</p>
+            <div style="display: flex; gap: 1.5rem; justify-content: center;">
+                <a href="portfolio.html" class="btn btn-primary">Explore Our Projects</a>
+                <a href="contact.html" class="btn" style="background: rgba(255, 255, 255, 0.1); color: var(--white); border: 1px solid rgba(255, 255, 255, 0.3); backdrop-filter: blur(10px);">Start Your Journey</a>
+            </div>
+        </div>
+    </header>
+
+    <script>
+        window.addEventListener('scroll', function() {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('scrolled');
+            } else {
+                nav.classList.remove('scrolled');
+            }
+        });
+    </script>
+
+    <div class="stats-bar">
+        <div class="stat-item">
+            <h3>150+</h3>
+            <p>Projects Delivered</p>
+        </div>
+        <div class="stat-item">
+            <h3>98%</h3>
+            <p>Client Satisfaction</p>
+        </div>
+        <div class="stat-item">
+            <h3>12+</h3>
+            <p>Global Awards</p>
+        </div>
+        <div class="stat-item">
+            <h3>8yrs</h3>
+            <p>Industry Expertise</p>
+        </div>
+    </div>
+
+    <section>
+        <div class="section-header">
+            <h2>What Makes Us Different</h2>
+            <p>We don't just build websites; we create high-performance digital assets that drive growth and engagement.</p>
+        </div>
+        <div class="grid-3">
+            <div class="feature-card">
+                <div class="icon"><i class="fas fa-rocket"></i></div>
+                <h3>Strategic Innovation</h3>
+                <p>We align every design decision with your core business goals and market positioning.</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon"><i class="fas fa-shield-alt"></i></div>
+                <h3>Performance & Trust</h3>
+                <p>Lightning-fast load times and iron-clad security come standard with every project.</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon"><i class="fas fa-users"></i></div>
+                <h3>User-Centric Core</h3>
+                <p>Deep research into user behavior ensures intuitive experiences that convert visitors.</p>
+            </div>
+        </div>
+    </section>
+
+    <section style="background: var(--gray-light);">
+        <div class="section-header">
+            <h2>Our Core Expertise</h2>
+            <p>A comprehensive suite of services designed for the modern digital landscape.</p>
+        </div>
+        <div class="grid-3">
+            <div class="feature-card" style="background: white;">
+                <i class="fas fa-paint-brush" style="font-size: 2rem; color: var(--primary); margin-bottom: 2rem;"></i>
+                <h3>Creative UI/UX Design</h3>
+                <p>Visual narratives that capture brand essence while ensuring functional clarity.</p>
+            </div>
+            <div class="feature-card" style="background: white;">
+                <i class="fas fa-code" style="font-size: 2rem; color: var(--primary); margin-bottom: 2rem;"></i>
+                <h3>Full-Stack Development</h3>
+                <p>Clean, scalable code using modern frameworks like React, Node.js, and Webflow.</p>
+            </div>
+            <div class="feature-card" style="background: white;">
+                <i class="fas fa-chart-line" style="font-size: 2rem; color: var(--primary); margin-bottom: 2rem;"></i>
+                <h3>Digital Growth Strategy</h3>
+                <p>Optimizing your digital footprint for maximum visibility and sustainable scaling.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <a href="#" class="logo">Nex<span>Gen</span></a>
+                <p style="margin-top: 1.5rem; color: var(--text-muted);">Empowering brands through precision engineering and visionary design since 2018.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="portfolio.html">Our Work</a></li>
+                    <li><a href="contact.html">Careers</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Start a Journey</h4>
+                <p style="color: var(--text-muted); margin-bottom: 1.5rem;">Ready to elevate your digital presence?</p>
+                <a href="contact.html" class="btn btn-primary" style="padding: 0.8rem 1.5rem; font-size: 0.9rem;">Book a Consultation</a>
+            </div>
+        </div>
+        <div style="text-align: center; color: var(--text-muted); padding-top: 3rem; border-top: 1px solid var(--gray-border); font-size: 0.9rem;">
+            &copy; 2026 NexGen Digital Group. All rights reserved.
+        </div>
+    </footer>
+</body>
+</html>
